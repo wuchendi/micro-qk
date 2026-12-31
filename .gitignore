@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.angular/
+.turbo/
+.wrangler/
+*.tsbuildinfo
+
+# Env files
+.env
+.env.*.local
+.env.local
+
+# Logs
+*.log*
+
+# Editor / OS
+.idea
+.DS_Store
+
+# Temp
+.tmp/
+tmp/

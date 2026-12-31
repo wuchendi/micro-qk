@@ -1,0 +1,7 @@
+{
+  "extends": "@cdlab/micro-tsconfig/angular.json",
+  "compilerOptions": {
+    "types": ["vite/client"]
+  },
+  "files": ["src/main.ts"]
+}

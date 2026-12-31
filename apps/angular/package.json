@@ -1,0 +1,38 @@
+{
+  "name": "@cdlab/micro-angular",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "Angular 22 micro app, zoneless.",
+  "author": "wudi <wuchendi96@gmail.com>",
+  "license": "MIT",
+  "homepage": "https://github.com/WuChenDi",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/WuChenDi/micro-qk.git",
+    "directory": "apps/angular"
+  },
+  "scripts": {
+    "dev": "nsl run -n micro-qk-angular vite",
+    "build": "vite build",
+    "typecheck": "ngc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@angular/common": "^22.3.4",
+    "@angular/compiler": "^22.3.4",
+    "@angular/core": "^22.3.4",
+    "@angular/platform-browser": "^22.3.4",
+    "@angular/router": "^22.3.4",
+    "rxjs": "^7.8.2",
+    "tslib": "^2.8.1"
+  },
+  "devDependencies": {
+    "@analogjs/vite-plugin-angular": "^3.2.1",
+    "@angular/build": "^22.3.2",
+    "@angular/compiler-cli": "^22.3.4",
+    "@cdlab/micro-shared": "workspace:*",
+    "@cdlab/micro-tsconfig": "workspace:*",
+    "typescript": "~6.0.3",
+    "vite": "catalog:"
+  }
+}

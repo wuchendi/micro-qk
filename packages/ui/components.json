@@ -1,0 +1,25 @@
+{
+  "$schema": "https://ui.shadcn.com/schema.json",
+  "style": "base-nova",
+  "rsc": false,
+  "tsx": true,
+  "tailwind": {
+    "config": "",
+    "css": "src/styles/globals.css",
+    "baseColor": "neutral",
+    "cssVariables": true
+  },
+  "iconLibrary": "lucide",
+  "aliases": {
+    "components": "@cdlab/micro-ui/components",
+    "utils": "@cdlab/micro-ui/lib/utils",
+    "hooks": "@cdlab/micro-ui/hooks",
+    "lib": "@cdlab/micro-ui/lib",
+    "ui": "@cdlab/micro-ui/components"
+  },
+  "registries": {
+    "@react-bits": "https://reactbits.dev/r/{name}.json",
+    "@ikui": "https://ik-ui.pages.dev/r/{name}.json",
+    "@cdlab": "https://wuchendi.github.io/appshell/r/{name}.json"
+  }
+}

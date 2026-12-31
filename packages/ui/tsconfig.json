@@ -1,0 +1,9 @@
+{
+  "extends": "@cdlab/micro-tsconfig/react.json",
+  "compilerOptions": {
+    "paths": {
+      "@cdlab/micro-ui/*": ["./src/*"]
+    }
+  },
+  "include": ["src"]
+}

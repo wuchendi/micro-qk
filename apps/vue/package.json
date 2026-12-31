@@ -1,0 +1,32 @@
+{
+  "name": "@cdlab/micro-vue",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "Vue 3 micro app.",
+  "author": "wudi <wuchendi96@gmail.com>",
+  "license": "MIT",
+  "homepage": "https://github.com/WuChenDi",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/WuChenDi/micro-qk.git",
+    "directory": "apps/vue"
+  },
+  "scripts": {
+    "dev": "nsl run -n micro-qk-vue vite",
+    "build": "vite build",
+    "typecheck": "vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "vue": "^3.5.48",
+    "vue-router": "^5.7.7"
+  },
+  "devDependencies": {
+    "@cdlab/micro-shared": "workspace:*",
+    "@cdlab/micro-tsconfig": "workspace:*",
+    "@vitejs/plugin-vue": "^6.1.2",
+    "typescript": "~6.0.3",
+    "vite": "catalog:",
+    "vue-tsc": "^3.4.5"
+  }
+}

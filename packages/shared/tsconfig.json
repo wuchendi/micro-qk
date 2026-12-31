@@ -1,0 +1,7 @@
+{
+  "extends": "@cdlab/micro-tsconfig/base.json",
+  "compilerOptions": {
+    "types": ["node"]
+  },
+  "include": ["src"]
+}

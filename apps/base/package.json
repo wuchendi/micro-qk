@@ -1,0 +1,48 @@
+{
+  "name": "@cdlab/micro-base",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "Host app: layout, navigation and micro app loading, built with React and shadcn/ui.",
+  "author": "wudi <wuchendi96@gmail.com>",
+  "license": "MIT",
+  "homepage": "https://github.com/WuChenDi",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/WuChenDi/micro-qk.git",
+    "directory": "apps/base"
+  },
+  "scripts": {
+    "dev": "nsl run -n micro-qk vite",
+    "build": "vite build",
+    "preview": "nsl run -n micro-qk-preview wrangler dev",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@cdlab/micro-shared": "workspace:*",
+    "@cdlab/micro-ui": "workspace:*",
+    "@qiankunjs/react": "^1.0.0",
+    "@tanstack/react-router": "^1.172.1",
+    "cn": "^0.5.2",
+    "lucide-react": "^1.98.0",
+    "qiankun": "^3.1.0",
+    "react": "catalog:",
+    "react-dom": "catalog:",
+    "react-resizable-panels": "^4.28.2"
+  },
+  "devDependencies": {
+    "@cdlab/micro-angular": "workspace:*",
+    "@cdlab/micro-react": "workspace:*",
+    "@cdlab/micro-tsconfig": "workspace:*",
+    "@cdlab/micro-vue": "workspace:*",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
+    "@vitejs/plugin-react": "catalog:",
+    "tailwindcss": "^4.3.5",
+    "typescript": "catalog:",
+    "vite": "catalog:",
+    "wrangler": "^4.177.0"
+  }
+}
